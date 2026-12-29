@@ -144,8 +144,8 @@
 					<h3 class="text-2xl font-semibold text-center mb-2">Augusto Magalhães</h3>
 					<h4>Product Specialist</h4>
 					<div class="flex mt-2">
+						<a class="hover:bg-primary-500 hover:text-primary-50 transition rounded p-2" href="https://www.linkedin.com/in/augusto-magalh%C3%A3es-gomes-005b711b6/"><i class="text-xs" data-lucide="linkedin"></i></a>
 						<a class="hover:bg-primary-500 hover:text-primary-50 transition rounded p-2" href=""><i class="text-xs" data-lucide="instagram"></i></a>
-						<a class="hover:bg-primary-500 hover:text-primary-50 transition rounded p-2" href=""><i class="text-xs" data-lucide="facebook"></i></a>
 					</div>
 				</div>
 
